@@ -1,0 +1,153 @@
+{
+  "brand": "ClinicFinder",
+  "nav": {
+    "home": "Home",
+    "clinics": "Clinics",
+    "offers": "Offers",
+    "language": "العربية"
+  },
+  "hero": {
+    "badge": "Trusted healthcare, simplified",
+    "title": "Book trusted clinics near you",
+    "subtitle": "Discover top-rated clinics across specialties. Compare, choose and book online or via WhatsApp in seconds.",
+    "searchPlaceholder": "Search treatments or clinics",
+    "locationPlaceholder": "All cities",
+    "searchButton": "Search",
+    "allCategories": "All categories",
+    "statClinics": "Verified clinics",
+    "statBookings": "Appointments booked",
+    "statRating": "Average rating"
+  },
+  "footer": {
+    "tagline": "The easiest way to discover and book trusted clinics across specialties.",
+    "explore": "Explore",
+    "company": "Company",
+    "about": "About us",
+    "contact": "Contact",
+    "careers": "Careers",
+    "forClinics": "For clinics",
+    "help": "Help center",
+    "terms": "Terms",
+    "privacy": "Privacy",
+    "rights": "All rights reserved."
+  },
+  "categories": {
+    "title": "Browse by specialty",
+    "viewAll": "View all"
+  },
+  "offers": {
+    "title": "Recommended",
+    "subtitle": "Featured clinics with active promotions."
+  },
+  "clinics": {
+    "title": "Explore clinics",
+    "resultsCount": "{{count}} clinic",
+    "resultsCount_other": "{{count}} clinics",
+    "empty": "No clinics match your search.",
+    "loadMore": "Load more",
+    "promoted": "Featured",
+    "from": "from",
+    "reviews": "{{count}} review",
+    "reviews_other": "{{count}} reviews"
+  },
+  "card": {
+    "bookWeb": "Book via Web",
+    "whatsapp": "WhatsApp",
+    "call": "Call",
+    "viewDetails": "View details"
+  },
+  "detail": {
+    "back": "Back",
+    "services": "Services",
+    "seeAllServices": "See all services",
+    "otherGroup": "Other",
+    "about": "About",
+    "openingHours": "Opening hours",
+    "location": "Location",
+    "contact": "Contact",
+    "book": "Book now",
+    "bookService": "Book",
+    "closed": "Closed",
+    "viewOnMap": "View on map",
+    "getDirections": "Get directions",
+    "seeAllPhotos": "See all {{count}} photos",
+    "reviewsSummary": "{{rating}} ({{count}} reviews)",
+    "minutesShort": "min",
+    "team": "Team",
+    "reviews": "Reviews",
+    "basedOn": "Based on {{count}} reviews",
+    "writeReview": "Write a review",
+    "seeAllReviews": "See all reviews",
+    "ratingLabel": "Rating",
+    "yourReview": "Your review",
+    "yourName": "Your name",
+    "submitReview": "Submit review",
+    "reviewThanks": "Thank you! Your review has been posted."
+  },
+  "member": {
+    "backToClinic": "Back to clinic",
+    "about": "About",
+    "experience": "Experience",
+    "years": "{{count}} years",
+    "specialties": "Specialties",
+    "worksAt": "Works at",
+    "rating": "Rating",
+    "bookWith": "Book at this clinic",
+    "notFound": "Team member not found."
+  },
+  "days": {
+    "monday": "Monday",
+    "tuesday": "Tuesday",
+    "wednesday": "Wednesday",
+    "thursday": "Thursday",
+    "friday": "Friday",
+    "saturday": "Saturday",
+    "sunday": "Sunday"
+  },
+  "status": {
+    "openUntil": "Open until {{time}}",
+    "closedToday": "Closed today"
+  },
+  "booking": {
+    "title": "Book an appointment",
+    "stepServices": "Services",
+    "stepDateTime": "Date & time",
+    "stepDetails": "Your details",
+    "stepConfirm": "Confirm",
+    "selectServices": "Select services",
+    "selectServicesHint": "Choose one or more services to book.",
+    "chooseDate": "Choose a date",
+    "chooseTime": "Choose a time",
+    "noSlots": "Closed on this day — please pick another date.",
+    "name": "Full name",
+    "phone": "Phone number",
+    "email": "Email (optional)",
+    "notes": "Notes (optional)",
+    "notesPlaceholder": "Anything the clinic should know?",
+    "summary": "Booking summary",
+    "total": "Total",
+    "duration": "Duration",
+    "back": "Back",
+    "next": "Next",
+    "continue": "Continue",
+    "yourBooking": "Your booking",
+    "emptyCart": "Select one or more services to continue.",
+    "remove": "Remove",
+    "confirm": "Confirm booking",
+    "submitting": "Booking...",
+    "successTitle": "Booking confirmed!",
+    "successBody": "Your appointment request has been sent. The clinic will contact you to confirm.",
+    "reference": "Reference",
+    "done": "Done",
+    "addMore": "Add more",
+    "selected": "{{count}} selected",
+    "errorRequired": "This field is required",
+    "errorPickTime": "Please pick a time slot"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong. Please try again.",
+    "retry": "Retry",
+    "notFound": "Clinic not found."
+  }
+}
